@@ -1,0 +1,42 @@
+body{
+    background-color: aquamarine;
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+}
+nav ul{
+    display: flex;
+    justify-content: space-around;
+    width: 50%;
+    list-style-type: none;
+    a{
+        text-decoration: none;
+        color:aliceblue;
+        font-size: 1rem;
+    }
+}
+nav{
+    background-color: limegreen;
+    padding: 5px;
+}
+form{
+    display: flex;
+    justify-content: center;
+}
+.form-control{
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+}
+input{
+    padding: 10px;
+    border-radius: 7px;
+    border: none;
+    margin: 10px;
+}
+button{
+    padding: 7px;
+    border-radius: 7px;
+    border: none;
+    cursor: pointer;
+}

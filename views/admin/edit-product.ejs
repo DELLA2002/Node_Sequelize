@@ -1,0 +1,18 @@
+<%- include('../includes/head.ejs') %>
+
+</head>
+<body>
+    <%- include('../includes/nav.ejs') %>
+
+    <main>
+        <form action="/admin/<% if (editing) { %>edit-product<% } else { %>add-product<% } %>" method="POST">
+            <div class="form-control">
+                <input type="text" name="title" value="<% if (editing) { %><%= product.title%><% } %>">
+                <button type="submit"><% if (editing) { %>Update product<% } else { %>add product<% } %></button>
+            </div>
+            <% if (editing) { %>
+                <input type="hidden" name="productId" value="<%= product.id%>">
+            <% } %>
+        </form>
+    </main>
+<%- include('../includes/end.ejs') %>
